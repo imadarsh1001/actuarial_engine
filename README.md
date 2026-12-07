@@ -1,5 +1,10 @@
 # Actuarial Claims and Premium Processing Engine
 
+[![Python 3.12+](https://img.shields.io/badge/python-3.12+-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![pandas](https://img.shields.io/badge/pandas-2.2+-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![pytest](https://img.shields.io/badge/tests-22%20passed-2ea44f?logo=pytest&logoColor=white)](https://docs.pytest.org/)
+[![Architecture](https://img.shields.io/badge/architecture-OOP%20%7C%20SOLID-blue)](#oop-concepts-implemented--why)
+
 A modular, production-oriented **Actuarial Claims and Premium Processing Engine** built in Python using `pandas`, `numpy`, object-oriented design, SOLID principles, and `pytest`.
 
 This project models a realistic general-insurance monthly valuation pipeline: ingesting policy and claims data from pluggable sources, enforcing strict schema and business-rule validation, computing vectorized earned exposure and earned premium, pre-aggregating claims to avoid premium duplication, reconciling financial totals, executing interchangeable actuarial models, and exporting reports atomically.

@@ -7,6 +7,23 @@ name = "actuarial-engine"
 version = "0.1.0"
 description = "Modular Actuarial Claims and Premium Processing Engine"
 requires-python = ">=3.12"
+keywords = [
+    "actuarial",
+    "insurance",
+    "claims-processing",
+    "premium-calculation",
+    "pandas",
+    "data-pipeline",
+    "solid-principles",
+    "design-patterns",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+]
 dependencies = [
     "pandas>=2.2.0,<3.0.0",
     "numpy>=1.26.0",
