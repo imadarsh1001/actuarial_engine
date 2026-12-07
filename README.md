@@ -186,8 +186,8 @@ Running `main.py` on the sample datasets (`data/policies.csv` and `data/claims.c
 ### Earned Exposure & Earned Premium
 In `PolicyProcessor` (`processing/policy_processor.py`), calculations are fully vectorized with `pandas` (avoiding slow `iterrows()` loops):
 
-- $\text{Policy Days} = \text{end\_date} - \text{start\_date}$
-- $\text{Earned Days} = \text{clip}((\text{valuation\_date} - \text{start\_date}) + 1,\ 0,\ \text{Policy Days})$
+- $\text{Policy Days} = \text{End Date} - \text{Start Date}$
+- $\text{Earned Days} = \text{clip}((\text{Valuation Date} - \text{Start Date}) + 1,\ 0,\ \text{Policy Days})$
 - $\text{Earned Exposure} = \frac{\text{Earned Days}}{365}$
 - $\text{Earned Premium} = \text{Written Premium} \times \frac{\text{Earned Days}}{\text{Policy Days}}$
 - $\text{Unearned Premium} = \text{Written Premium} - \text{Earned Premium}$
