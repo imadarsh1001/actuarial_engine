@@ -1,0 +1,5 @@
+policy_id,product,start_date,end_date,written_premium
+P001,Motor,2025-01-01,2026-01-01,12000
+P002,Motor,2025-07-01,2026-07-01,24000
+P003,Health,2025-01-01,2026-01-01,18000
+P004,Health,2025-01-01,2026-01-01,30000

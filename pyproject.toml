@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "actuarial-engine"
+version = "0.1.0"
+description = "Modular Actuarial Claims and Premium Processing Engine"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2.0,<3.0.0",
+    "numpy>=1.26.0",
+    "pyarrow>=15.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
